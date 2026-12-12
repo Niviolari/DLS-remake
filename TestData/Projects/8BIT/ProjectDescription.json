@@ -1,0 +1,140 @@
+{
+  "ProjectName": "8BIT",
+  "DLSVersion_LastSaved": "2.1.6",
+  "DLSVersion_EarliestCompatible": "2.0.0",
+  "CreationTime": "2026-12-06T19:16:51.350+03:00",
+  "LastSaveTime": "2026-12-08T23:19:22.511+03:00",
+  "Prefs_MainPinNamesDisplayMode": 1,
+  "Prefs_ChipPinNamesDisplayMode": 1,
+  "Prefs_GridDisplayMode": 0,
+  "Prefs_Snapping": 0,
+  "Prefs_StraightWires": 0,
+  "Prefs_SimPaused": false,
+  "Prefs_SimTargetStepsPerSecond": 48,
+  "Prefs_SimStepsPerClockTick": 2,
+  "AllCustomChipNames":[
+    "r16_dec",
+    "NOT",
+    "AND",
+    "OR",
+    "NOR",
+    "XOR",
+    "XNOR",
+    "D-Latch",
+    "D-Trigger",
+    "8-BIT_R",
+    "16X8-BIT R",
+    "8-BIT AND",
+    "8-BIT OR",
+    "8-BIT NOT",
+    "Mux 2x8-1x8BIT",
+    "16X8-BIT MUX",
+    "16x8-BIT R FILE",
+    "1-BIT SUM",
+    "8-BIT SUM",
+    "SUM+Reg TEST",
+    "8-BIT NAND",
+    "8-BIT XOR",
+    "8-BIT XNOR",
+    "8-BIT NOR",
+    "8-BIT ALU 8-LoOp",
+    "Counter 8-BIT",
+    "TEST1",
+    "16X8-BIT RAM",
+    "16X16 8-BIT RAM",
+    "16-1 8-BIT MUX",
+    "Mux 2-1 4-BIT"
+  ],
+  "StarredList":[
+    {
+      "Name":"IN/OUT",
+      "IsCollection":true
+    },
+    {
+      "Name":"BUS",
+      "IsCollection":true
+    },
+    {
+      "Name":"DISPLAY",
+      "IsCollection":true
+    },
+    {
+      "Name":"MERGE/SPLIT",
+      "IsCollection":true
+    },
+    {
+      "Name":"OTHER",
+      "IsCollection":true
+    },
+    {
+      "Name":"MEMORY",
+      "IsCollection":true
+    },
+    {
+      "Name":"BASIC",
+      "IsCollection":true
+    },
+    {
+      "Name":"LOGIC",
+      "IsCollection":true
+    },
+    {
+      "Name":"TEST1",
+      "IsCollection":false
+    },
+    {
+      "Name":"16X16 8-BIT RAM",
+      "IsCollection":false
+    },
+    {
+      "Name":"16-1 8-BIT MUX",
+      "IsCollection":false
+    },
+    {
+      "Name":"Mux 2-1 4-BIT",
+      "IsCollection":false
+    }
+  ],
+  "ChipCollections":[
+    {
+      "Chips":["CLOCK","PULSE","KEY","3-STATE BUFFER"],
+      "IsToggledOpen":true,
+      "Name":"BASIC"
+    },
+    {
+      "Chips":["IN-1","IN-4","IN-8","OUT-1","OUT-4","OUT-8"],
+      "IsToggledOpen":false,
+      "Name":"IN/OUT"
+    },
+    {
+      "Chips":["1-4BIT","1-8BIT","4-8BIT","4-1BIT","8-4BIT","8-1BIT"],
+      "IsToggledOpen":false,
+      "Name":"MERGE/SPLIT"
+    },
+    {
+      "Chips":["BUS-1","BUS-4","BUS-8"],
+      "IsToggledOpen":false,
+      "Name":"BUS"
+    },
+    {
+      "Chips":["7-SEGMENT","DOT DISPLAY","RGB DISPLAY","LED"],
+      "IsToggledOpen":false,
+      "Name":"DISPLAY"
+    },
+    {
+      "Chips":["ROM 256×16","16X8-BIT R","8-BIT_R","D-Trigger","D-Latch","16x8-BIT R FILE"],
+      "IsToggledOpen":true,
+      "Name":"MEMORY"
+    },
+    {
+      "Chips":["BUZZER","r16_dec","Mux 2x8-1x8BIT","16X8-BIT MUX","SUM+Reg TEST","8-BIT ALU 8-LoOp","Counter 8-BIT","TEST1","16X8-BIT RAM","16X16 8-BIT RAM","16-1 8-BIT MUX","Mux 2-1 4-BIT"],
+      "IsToggledOpen":true,
+      "Name":"OTHER"
+    },
+    {
+      "Chips":["8-BIT NOR","8-BIT XNOR","8-BIT XOR","8-BIT NAND","1-BIT SUM","8-BIT SUM","8-BIT NOT","8-BIT OR","8-BIT AND","NAND","XOR","NOR","OR","AND","NOT","XNOR"],
+      "IsToggledOpen":true,
+      "Name":"LOGIC"
+    }
+  ]
+}
